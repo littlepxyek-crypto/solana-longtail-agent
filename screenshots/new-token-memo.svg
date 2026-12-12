@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" font-family="monospace" font-size="15">
+<rect width="1100" height="620" fill="#0d1117"/><rect width="1100" height="40" fill="#161b22"/>
+<text x="20" y="26" fill="#58a6ff">python3 agent.py check &lt;brand-new mint&gt;</text>
+<text x="20" y="66" fill="#58a6ff" xml:space="preserve"># Due-diligence memo: Shamrock Frog (SHAMROCK)</text>
+<text x="20" y="88" fill="#e6edf3" xml:space="preserve"></text>
+<text x="20" y="110" fill="#e6edf3" xml:space="preserve">- Mint: `2guFNjJNvi4SN4dKzWi9R8bAKhcKkm9dmkcpqw7Lpump`</text>
+<text x="20" y="132" fill="#e6edf3" xml:space="preserve">- Price: $0.00000092 · Market cap: n/a · FDV: $1.84K [tokens]</text>
+<text x="20" y="154" fill="#e6edf3" xml:space="preserve">- DEX reserve: n/a · 24h volume: n/a [tokens]</text>
+<text x="20" y="176" fill="#e6edf3" xml:space="preserve">- GT Score: n/a · Honeypot: False [token/info]</text>
+<text x="20" y="198" fill="#e6edf3" xml:space="preserve">- Mint authority: renounced/none · Freeze authority: renounced/none [token/info]</text>
+<text x="20" y="220" fill="#e6edf3" xml:space="preserve">- Holders: None · Top-10 share: None% · Largest: None% [top_holders]</text>
+<text x="20" y="242" fill="#e6edf3" xml:space="preserve">- Developer holding: 0.0% [token/info]</text>
+<text x="20" y="264" fill="#e6edf3" xml:space="preserve">- Categories: Pump Fun [token/info]</text>
+<text x="20" y="286" fill="#e6edf3" xml:space="preserve">- Pool SHAMROCK / SOL: reserve $375.60, 24h vol $206.22, since 2026-12-12T05:35:49Z</text>
+<text x="20" y="308" fill="#e6edf3" xml:space="preserve">[tokens?include=top_pools]</text>
+<text x="20" y="330" fill="#e6edf3" xml:space="preserve"></text>
+<text x="20" y="352" fill="#58a6ff" xml:space="preserve">## Verdict: HIGH RISK / AVOID — Safety score (agent&#x27;s own rules): 20/100</text>
+<text x="20" y="374" fill="#e6edf3" xml:space="preserve"></text>
+<text x="20" y="396" fill="#58a6ff" xml:space="preserve">### Why points were deducted</text>
+<text x="20" y="418" fill="#f85149" xml:space="preserve">- -15 no GT Score yet (token too new/unindexed)</text>
+<text x="20" y="440" fill="#f85149" xml:space="preserve">- -10 holder concentration unknown</text>
+<text x="20" y="462" fill="#f85149" xml:space="preserve">- -10 holder count unknown</text>
+<text x="20" y="484" fill="#f85149" xml:space="preserve">- -20 top pools hold only $375.60 reserve</text>
+<text x="20" y="506" fill="#f85149" xml:space="preserve">- -10 FDV only $1.84K</text>
+<text x="20" y="528" fill="#f85149" xml:space="preserve">- -15 newest top pool is under 24h old</text>
+<text x="20" y="550" fill="#e6edf3" xml:space="preserve"></text>
+<text x="20" y="572" fill="#e6edf3" xml:space="preserve">_Data by CoinGecko API. Scores/verdicts are this agent&#x27;s own rules, not CoinGecko</text>
+<text x="20" y="594" fill="#e6edf3" xml:space="preserve">fields. Not financial advice._</text>
+</svg>

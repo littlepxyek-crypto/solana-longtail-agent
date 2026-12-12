@@ -53,9 +53,9 @@ Data quirks handled explicitly: `is_honeypot` can be the string `"unknown"` and 
 
 ## Screenshots
 
-![BONK memo](screenshots/bonk-memo.png)
-![Brand-new token memo](screenshots/new-token-memo.png)
-![Watch mode, Indonesian](screenshots/watch-id.png)
+![BONK memo](screenshots/bonk-memo.svg)
+![Brand-new token memo](screenshots/new-token-memo.svg)
+![Watch mode, Indonesian](screenshots/watch-id.svg)
 
 ## Tests
 

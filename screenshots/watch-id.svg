@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="906" font-family="monospace" font-size="15">
+<rect width="1100" height="906" fill="#0d1117"/><rect width="1100" height="40" fill="#161b22"/>
+<text x="20" y="26" fill="#58a6ff">python3 agent.py watch BONK --lang id</text>
+<text x="20" y="66" fill="#58a6ff" xml:space="preserve"># Memo due-diligence: Bonk (Bonk)</text>
+<text x="20" y="88" fill="#e6edf3" xml:space="preserve"></text>
+<text x="20" y="110" fill="#e6edf3" xml:space="preserve">- Mint: `DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263`</text>
+<text x="20" y="132" fill="#e6edf3" xml:space="preserve">- Price: $0.00000191 · Market cap: $168.43M · FDV: $168.43M [tokens]</text>
+<text x="20" y="154" fill="#e6edf3" xml:space="preserve">- DEX reserve: $1.30M · 24h volume: $253.23K [tokens]</text>
+<text x="20" y="176" fill="#e6edf3" xml:space="preserve">- GT Score: 54.51208441558442 · Honeypot: False [token/info]</text>
+<text x="20" y="198" fill="#e6edf3" xml:space="preserve">- Mint authority: renounced/none · Freeze authority: renounced/none [token/info]</text>
+<text x="20" y="220" fill="#e6edf3" xml:space="preserve">- Holders: 1015291 · Top-10 share: 40.39% · Largest: 10.62% [top_holders]</text>
+<text x="20" y="242" fill="#e6edf3" xml:space="preserve">- Developer holding: 0.0% [token/info]</text>
+<text x="20" y="264" fill="#e6edf3" xml:space="preserve">- Categories: Bonk Flippers, Charms Character [token/info]</text>
+<text x="20" y="286" fill="#e6edf3" xml:space="preserve">- 24h price change: 2.66% · drawdown from 24h high: -1.0% [pool/ohlcv/hour]</text>
+<text x="20" y="308" fill="#e6edf3" xml:space="preserve">- Solana RPC cross-check: mint authority None, freeze authority None [Solana</text>
+<text x="20" y="330" fill="#e6edf3" xml:space="preserve">getAccountInfo]</text>
+<text x="20" y="352" fill="#e6edf3" xml:space="preserve">- Comparable (Meme): DOGE mcap $7.51B, 24h 1.42179% [coins/markets?category]</text>
+<text x="20" y="374" fill="#e6edf3" xml:space="preserve">- Comparable (Meme): SHIB mcap $1.91B, 24h 0.74309% [coins/markets?category]</text>
+<text x="20" y="396" fill="#e6edf3" xml:space="preserve">- Comparable (Meme): PEPE mcap $1.55B, 24h 0.91981% [coins/markets?category]</text>
+<text x="20" y="418" fill="#e6edf3" xml:space="preserve">- Comparable (Meme): M mcap $1.23B, 24h 0.67925% [coins/markets?category]</text>
+<text x="20" y="440" fill="#e6edf3" xml:space="preserve">- Comparable (Meme): 币安人生 mcap $485.16M, 24h -2.66735% [coins/markets?category]</text>
+<text x="20" y="462" fill="#e6edf3" xml:space="preserve">- Pool Bonk / SOL: reserve $183.90K, 24h vol $101.48K, since 2026-05-01T00:00:04Z</text>
+<text x="20" y="484" fill="#e6edf3" xml:space="preserve">[tokens?include=top_pools]</text>
+<text x="20" y="506" fill="#e6edf3" xml:space="preserve">- Pool Bonk / USDC: reserve $192.48K, 24h vol $83.24K, since 2026-05-01T01:08:20Z</text>
+<text x="20" y="528" fill="#e6edf3" xml:space="preserve">[tokens?include=top_pools]</text>
+<text x="20" y="550" fill="#e6edf3" xml:space="preserve">- Pool Bonk / USDC: reserve $57.60K, 24h vol $33.33K, since 2026-06-16T19:28:58Z</text>
+<text x="20" y="572" fill="#e6edf3" xml:space="preserve">[tokens?include=top_pools]</text>
+<text x="20" y="594" fill="#e6edf3" xml:space="preserve"></text>
+<text x="20" y="616" fill="#58a6ff" xml:space="preserve">## Vonis: LOWER RISK — Skor keamanan (aturan agen sendiri): 80/100</text>
+<text x="20" y="638" fill="#e6edf3" xml:space="preserve"></text>
+<text x="20" y="660" fill="#58a6ff" xml:space="preserve">### Alasan poin dikurangi</text>
+<text x="20" y="682" fill="#f85149" xml:space="preserve">- -10 GT Score 55 below 70</text>
+<text x="20" y="704" fill="#f85149" xml:space="preserve">- -10 top 10 holders control 40.4%</text>
+<text x="20" y="726" fill="#e6edf3" xml:space="preserve"></text>
+<text x="20" y="748" fill="#58a6ff" xml:space="preserve">### Berubah sejak cek terakhir</text>
+<text x="20" y="770" fill="#e6edf3" xml:space="preserve">- price_usd: 1.910675376e-06 -&gt; 1.914112502e-06 (+0.2%)</text>
+<text x="20" y="792" fill="#e6edf3" xml:space="preserve">- reserve_usd: 1299036.0344188116 -&gt; 1298935.2204562158 (-0.0%)</text>
+<text x="20" y="814" fill="#e6edf3" xml:space="preserve">- volume_24h_usd: 253540.462847734 -&gt; 253234.080568902 (-0.1%)</text>
+<text x="20" y="836" fill="#e6edf3" xml:space="preserve"></text>
+<text x="20" y="858" fill="#e6edf3" xml:space="preserve">_Data by CoinGecko API. Scores/verdicts are this agent&#x27;s own rules, not CoinGecko</text>
+<text x="20" y="880" fill="#e6edf3" xml:space="preserve">fields. Not financial advice._</text>
+</svg>
